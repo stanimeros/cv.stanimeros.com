@@ -58,23 +58,27 @@ export CLOUDFLARE_ACCOUNT_ID=${CLOUDFLARE_ACCOUNT_ID:-$(printf '%s' "$zone_json"
 [[ -n $zone_id && -n $CLOUDFLARE_ACCOUNT_ID ]] || { echo "Could not read zone $zone_name with this token" >&2; exit 1; }
 pages="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
 
-cf "$pages/$project" | grep -q '"success":true' \
-  || npx wrangler pages project create "$project" --production-branch main
+# Create the Pages project through the API: newer wrangler turns `pages project create` into a Workers setup
+if ! cf "$pages/$project" | grep -q '"success": *true'; then
+  echo "→ creating Pages project $project"
+  cf -X POST --data "{\"name\":\"$project\",\"production_branch\":\"main\"}" "$pages" | grep -q '"success": *true' \
+    || { echo "Could not create Pages project $project" >&2; exit 1; }
+fi
 npx wrangler pages deploy dist --project-name "$project" --branch main --commit-dirty=true
 
 # Custom domain on the Pages project, once
-if ! cf "$pages/$project/domains" | grep -q "\"name\":\"$domain\""; then
+if ! cf "$pages/$project/domains" | grep -q "\"name\": *\"$domain\""; then
   echo "→ attaching $domain"
-  cf -X POST --data "{\"name\":\"$domain\"}" "$pages/$project/domains" | grep -q '"success":true' \
+  cf -X POST --data "{\"name\":\"$domain\"}" "$pages/$project/domains" | grep -q '"success": *true' \
     && echo "  ✓ attached" || echo "  ! could not attach, add it in Pages > $project > Custom domains" >&2
 fi
 
 # DNS: proxied CNAME -> <project>.pages.dev, once
 dns="https://api.cloudflare.com/client/v4/zones/$zone_id/dns_records"
-target=$(cf "$pages/$project" | sed -n 's/.*"subdomain":"\([^"]*\)".*/\1/p' | head -1)
-if [[ -n $target ]] && ! cf "$dns?name=$domain" | grep -q "\"name\":\"$domain\""; then
+target=$(cf "$pages/$project" | sed -n 's/.*"subdomain": *"\([^"]*\)".*/\1/p' | head -1)
+if [[ -n $target ]] && ! cf "$dns?name=$domain" | grep -q "\"name\": *\"$domain\""; then
   echo "→ DNS CNAME $domain → $target"
   cf -X POST --data "{\"type\":\"CNAME\",\"name\":\"${domain%%.*}\",\"content\":\"$target\",\"proxied\":true}" "$dns" \
-    | grep -q '"success":true' && echo "  ✓ added" || echo "  ! could not add the DNS record" >&2
+    | grep -q '"success": *true' && echo "  ✓ added" || echo "  ! could not add the DNS record" >&2
 fi
 echo "Done. https://$domain (a new domain can take a few minutes for SSL)"
