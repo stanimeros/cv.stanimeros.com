@@ -7,39 +7,39 @@
 }
 
 @layer components {
-  .nav-link { @apply rounded-full px-3 py-1.5 text-zinc-400 transition hover:bg-white/5 hover:text-white; }
-  .btn-primary { @apply inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-zinc-950 shadow-lg shadow-sky-500/10 transition hover:-translate-y-0.5 hover:bg-sky-300; }
-  .btn-ghost { @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-2.5 text-sm font-medium text-white transition hover:-translate-y-0.5 hover:border-white/20 hover:bg-white/10; }
+  .nav-link { @apply rounded-full px-3 py-1.5 text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900; }
+  .btn-primary { @apply inline-flex items-center gap-2 rounded-full bg-zinc-900 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-zinc-900/10 transition hover:-translate-y-0.5 hover:bg-sky-600; }
+  .btn-ghost { @apply inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-5 py-2.5 text-sm font-medium text-zinc-900 shadow-sm transition hover:-translate-y-0.5 hover:border-zinc-300; }
 
-  .stat { @apply rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur; }
-  .stat-num { @apply bg-gradient-to-br from-white to-zinc-400 bg-clip-text text-4xl font-bold tracking-tight text-transparent; }
-  .stat-label { @apply mt-1 text-sm text-zinc-400; }
+  .stat { @apply rounded-2xl border border-zinc-200 bg-white/80 p-5 shadow-sm backdrop-blur; }
+  .stat-num { @apply bg-gradient-to-br from-zinc-900 to-zinc-500 bg-clip-text text-4xl font-bold tracking-tight text-transparent; }
+  .stat-label { @apply mt-1 text-sm text-zinc-500; }
 
   .section { @apply scroll-mt-20 pt-24; }
-  .eyebrow { @apply font-mono text-xs font-medium tracking-widest text-sky-400 uppercase; }
-  .section-title { @apply mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl; }
+  .eyebrow { @apply font-mono text-xs font-medium tracking-widest text-sky-600 uppercase; }
+  .section-title { @apply mt-2 text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl; }
 
-  .card { @apply rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition duration-300 hover:border-white/20 hover:bg-white/[0.05]; }
+  .card { @apply rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm transition duration-300 hover:border-zinc-300 hover:shadow-md; }
   .job { @apply relative; }
-  .dot { @apply absolute top-7 -left-[1.6rem] size-2.5 rounded-full bg-zinc-600 ring-4 ring-zinc-950 sm:-left-[2.1rem]; }
-  .dot-live { @apply bg-sky-400 shadow-[0_0_12px] shadow-sky-400/70; }
+  .dot { @apply absolute top-7 -left-[1.6rem] size-2.5 rounded-full bg-zinc-300 ring-4 ring-white sm:-left-[2.1rem]; }
+  .dot-live { @apply bg-sky-500 shadow-[0_0_10px] shadow-sky-500/50; }
   .job-head { @apply flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-6; }
-  .job-title { @apply text-lg font-semibold text-white; }
-  .job-org { @apply text-sm text-zinc-400; }
-  .date { @apply shrink-0 font-mono text-xs text-zinc-500; }
+  .job-title { @apply text-lg font-semibold text-zinc-900; }
+  .job-org { @apply text-sm text-zinc-500; }
+  .date { @apply shrink-0 font-mono text-xs text-zinc-400; }
   .bullets { @apply mt-4 space-y-2 text-[0.95rem] leading-relaxed; }
-  .bullets li { @apply relative pl-5 before:absolute before:top-[0.7em] before:left-0 before:h-px before:w-2.5 before:bg-sky-400/60; }
+  .bullets li { @apply relative pl-5 before:absolute before:top-[0.7em] before:left-0 before:h-px before:w-2.5 before:bg-sky-500/70; }
   .tags { @apply mt-5 flex flex-wrap gap-1.5; }
-  .tags span { @apply rounded-md bg-sky-400/10 px-2 py-0.5 font-mono text-xs text-sky-300; }
+  .tags span { @apply rounded-md bg-sky-50 px-2 py-0.5 font-mono text-xs text-sky-700 ring-1 ring-sky-100; }
 
-  .pub { @apply relative flex flex-col gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-6 pr-12 transition duration-300 hover:-translate-y-1 hover:border-sky-400/30 hover:bg-white/[0.05]; }
-  .pub-venue { @apply font-mono text-xs text-sky-400; }
-  .pub-title { @apply leading-snug font-semibold text-white; }
+  .pub { @apply relative flex flex-col gap-3 rounded-2xl border border-zinc-200 bg-white p-6 pr-12 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-sky-300 hover:shadow-md; }
+  .pub-venue { @apply font-mono text-xs text-sky-600; }
+  .pub-title { @apply leading-snug font-semibold text-zinc-900; }
   .pub-authors { @apply mt-auto text-sm text-zinc-500; }
-  .pub-authors b { @apply font-medium text-zinc-300; }
-  .pub-arrow { @apply absolute top-5 right-5 text-zinc-500 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-sky-300; }
+  .pub-authors b { @apply font-medium text-zinc-800; }
+  .pub-arrow { @apply absolute top-5 right-5 text-zinc-400 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-sky-600; }
 
-  .skill-head { @apply mb-4 text-sm font-semibold text-white; }
+  .skill-head { @apply mb-4 text-sm font-semibold text-zinc-900; }
   .chips { @apply flex flex-wrap gap-1.5; }
-  .chips span { @apply rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-zinc-300; }
+  .chips span { @apply rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 text-sm text-zinc-700; }
 }

@@ -1,6 +1,6 @@
 # cv.stanimeros.com
 
-My CV as a single static page: HTML and [Tailwind CSS](https://tailwindcss.com) v4, compiled at build time, with
+My CV as a single static page (light theme): HTML and [Tailwind CSS](https://tailwindcss.com) v4, compiled at build time, with
 no JavaScript. Hosted on Cloudflare Pages.
 
 ```sh
