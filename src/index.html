@@ -24,6 +24,30 @@
   </script>
 </head>
 <body class="min-h-screen bg-white font-sans text-zinc-700 antialiased selection:bg-sky-200 selection:text-zinc-900">
+  <!-- Icons (Lucide, ISC licence) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.350 22.350 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.730l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></symbol>
+  </svg>
 
   <!-- Background glow + grid -->
   <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
@@ -49,9 +73,9 @@
 
     <!-- Hero -->
     <header class="pt-20 pb-16 sm:pt-28 sm:pb-20">
-      <p class="inline-flex items-center gap-2 rounded-full border border-emerald-600/20 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">
+      <p class="inline-flex items-center gap-1.5 rounded-full border border-emerald-600/20 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">
         <span class="relative flex size-2"><span class="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-60"></span><span class="relative inline-flex size-2 rounded-full bg-emerald-500"></span></span>
-        Open to new roles · open to relocation
+        Open to new roles <span class="text-emerald-600/50">·</span> <svg class="size-3.5" aria-hidden="true"><use href="#i-pin"/></svg> open to relocation
       </p>
       <h1 class="mt-6 text-5xl font-bold tracking-tight text-zinc-900 sm:text-7xl">
         Pantelis<br class="sm:hidden"> Stanimeros
@@ -81,24 +105,24 @@
 
     <!-- Stats -->
     <section aria-label="Highlights" class="grid grid-cols-2 gap-3 sm:grid-cols-4">
-      <div class="stat"><p class="stat-num">23</p><p class="stat-label">products shipped</p></div>
-      <div class="stat"><p class="stat-num">8</p><p class="stat-label">apps on App Store &amp; Google Play</p></div>
-      <div class="stat"><p class="stat-num">4</p><p class="stat-label">published papers</p></div>
-      <div class="stat"><p class="stat-num">3+</p><p class="stat-label">years building software</p></div>
+      <div class="stat"><svg class="stat-icon" aria-hidden="true"><use href="#i-package"/></svg><p class="stat-num">23</p><p class="stat-label">products shipped</p></div>
+      <div class="stat"><svg class="stat-icon" aria-hidden="true"><use href="#i-phone"/></svg><p class="stat-num">8</p><p class="stat-label">apps on App Store &amp; Google Play</p></div>
+      <div class="stat"><svg class="stat-icon" aria-hidden="true"><use href="#i-file"/></svg><p class="stat-num">4</p><p class="stat-label">published papers</p></div>
+      <div class="stat"><svg class="stat-icon" aria-hidden="true"><use href="#i-clock"/></svg><p class="stat-num">3+</p><p class="stat-label">years building software</p></div>
     </section>
 
     <!-- Experience -->
     <section id="experience" class="section">
       <h2 class="eyebrow">01 · Experience</h2>
-      <p class="section-title">Where I've worked</p>
+      <p class="section-title"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span>Where I've worked</p>
 
       <ol class="relative mt-10 space-y-6 border-l border-zinc-200 pl-6 sm:pl-8">
         <li class="job">
           <span class="dot dot-live"></span>
           <div class="card">
             <div class="job-head">
-              <div><h3 class="job-title">Assistant Researcher</h3><p class="job-org">Athena Research Center</p></div>
-              <p class="date">Jan 2026 — Present</p>
+              <div class="flex items-start gap-4"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg></span><div><h3 class="job-title">Assistant Researcher</h3><p class="job-org">Athena Research Center</p></div></div>
+              <p class="date"><svg class="size-3.5" aria-hidden="true"><use href="#i-calendar"/></svg>Jan 2026 — Present</p>
             </div>
             <ul class="bullets">
               <li>Research how autonomous vehicles communicate and make decisions in shared environments.</li>
@@ -112,8 +136,8 @@
           <span class="dot dot-live"></span>
           <div class="card">
             <div class="job-head">
-              <div><h3 class="job-title">Founder &amp; Software Engineer</h3><p class="job-org">Stanimeros Software Studio</p></div>
-              <p class="date">Jan 2025 — Present</p>
+              <div class="flex items-start gap-4"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-rocket"/></svg></span><div><h3 class="job-title">Founder &amp; Software Engineer</h3><p class="job-org">Stanimeros Software Studio</p></div></div>
+              <p class="date"><svg class="size-3.5" aria-hidden="true"><use href="#i-calendar"/></svg>Jan 2025 — Present</p>
             </div>
             <ul class="bullets">
               <li>Shipped 23 web and mobile products end-to-end, incl. client work in Greece, Germany and the UK.</li>
@@ -127,8 +151,8 @@
           <span class="dot"></span>
           <div class="card">
             <div class="job-head">
-              <div><h3 class="job-title">Database Developer</h3><p class="job-org">Pfizer</p></div>
-              <p class="date">Mar 2024 — Aug 2025</p>
+              <div class="flex items-start gap-4"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg></span><div><h3 class="job-title">Database Developer</h3><p class="job-org">Pfizer</p></div></div>
+              <p class="date"><svg class="size-3.5" aria-hidden="true"><use href="#i-calendar"/></svg>Mar 2024 — Aug 2025</p>
             </div>
             <ul class="bullets">
               <li>Developed databases and internal tools to support clinical trial data management.</li>
@@ -142,8 +166,8 @@
           <span class="dot"></span>
           <div class="card">
             <div class="job-head">
-              <div><h3 class="job-title">Full-Stack Developer</h3><p class="job-org">Dataspot.gr</p></div>
-              <p class="date">Jul 2023 — Mar 2024</p>
+              <div class="flex items-start gap-4"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span><div><h3 class="job-title">Full-Stack Developer</h3><p class="job-org">Dataspot.gr</p></div></div>
+              <p class="date"><svg class="size-3.5" aria-hidden="true"><use href="#i-calendar"/></svg>Jul 2023 — Mar 2024</p>
             </div>
             <ul class="bullets">
               <li>Built and maintained client websites and online shops.</li>
@@ -159,31 +183,31 @@
     <!-- Research -->
     <section id="research" class="section">
       <h2 class="eyebrow">02 · Research</h2>
-      <p class="section-title">Publications</p>
+      <p class="section-title"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>Publications</p>
       <div class="mt-10 grid gap-4 sm:grid-cols-2">
         <a class="pub group" href="https://doi.org/10.1145/3841645.3843410">
-          <span class="pub-venue">ACM SIGSPATIAL 2026 · Vision paper</span>
+          <span class="pub-venue"><svg class="size-3.5" aria-hidden="true"><use href="#i-file"/></svg>ACM SIGSPATIAL 2026 · Vision paper</span>
           <span class="pub-title">Toward Decentralized Spatial Coordination Among Heterogeneous Agents with Undisclosed Preferences</span>
           <span class="pub-authors"><b>Stanimeros, P.</b>, Kiourt, C., Karakasidis, A.</span>
-          <span class="pub-arrow" aria-hidden="true">↗</span>
+          <span class="pub-arrow"><svg class="size-4" aria-hidden="true"><use href="#i-arrow"/></svg></span>
         </a>
         <a class="pub group" href="https://doi.org/10.1007/s42979-025-04517-w">
-          <span class="pub-venue">SN Computer Science 2026 · Journal</span>
+          <span class="pub-venue"><svg class="size-3.5" aria-hidden="true"><use href="#i-file"/></svg>SN Computer Science 2026 · Journal</span>
           <span class="pub-title">Near for All: Clustering-Based Privacy-Preserving Meetings for Human–Autonomous Vehicle Ecosystems</span>
           <span class="pub-authors"><b>Stanimeros, P.</b>, Karakasidis, A.</span>
-          <span class="pub-arrow" aria-hidden="true">↗</span>
+          <span class="pub-arrow"><svg class="size-4" aria-hidden="true"><use href="#i-arrow"/></svg></span>
         </a>
         <a class="pub group" href="https://ceur-ws.org/Vol-4283/paper43.pdf">
-          <span class="pub-venue">CLEF 2026 · BioASQ shared task</span>
+          <span class="pub-venue"><svg class="size-3.5" aria-hidden="true"><use href="#i-file"/></svg>CLEF 2026 · BioASQ shared task</span>
           <span class="pub-title">A Multi-Component System for Multi-Label ICD-10 Classification of Greek Cardiology Discharge Summaries</span>
           <span class="pub-authors">Strafiotis, N., <b>Stanimeros, P.</b>, et al.</span>
-          <span class="pub-arrow" aria-hidden="true">↗</span>
+          <span class="pub-arrow"><svg class="size-4" aria-hidden="true"><use href="#i-arrow"/></svg></span>
         </a>
         <a class="pub group" href="https://doi.org/10.1007/978-3-031-93598-5_11">
-          <span class="pub-venue">MEDES 2025 · Springer CCIS</span>
+          <span class="pub-venue"><svg class="size-3.5" aria-hidden="true"><use href="#i-file"/></svg>MEDES 2025 · Springer CCIS</span>
           <span class="pub-title">Near: A Mobile Social Network for Finding Nearest Users with Privacy Preservation</span>
           <span class="pub-authors"><b>Stanimeros, P.</b>, Karakasidis, A.</span>
-          <span class="pub-arrow" aria-hidden="true">↗</span>
+          <span class="pub-arrow"><svg class="size-4" aria-hidden="true"><use href="#i-arrow"/></svg></span>
         </a>
       </div>
     </section>
@@ -191,30 +215,32 @@
     <!-- Skills -->
     <section id="skills" class="section">
       <h2 class="eyebrow">03 · Skills</h2>
-      <p class="section-title">What I work with</p>
+      <p class="section-title"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>What I work with</p>
       <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="card"><h3 class="skill-head">Languages</h3><div class="chips"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Dart</span><span>Java</span><span>C</span><span>C#</span><span>PHP</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div>
-        <div class="card"><h3 class="skill-head">Frameworks</h3><div class="chips"><span>React</span><span>Flutter</span><span>Node.js</span><span>Tailwind CSS</span><span>Vite</span><span>REST APIs</span></div></div>
-        <div class="card"><h3 class="skill-head">AI / ML</h3><div class="chips"><span>PyTorch</span><span>Reinforcement Learning</span><span>LLM APIs</span><span>Gemini</span><span>OpenAI</span></div></div>
-        <div class="card"><h3 class="skill-head">Databases</h3><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Firestore</span><span>Oracle DB</span></div></div>
-        <div class="card"><h3 class="skill-head">Cloud &amp; tools</h3><div class="chips"><span>Google Cloud</span><span>Cloud Functions</span><span>Firebase</span><span>Stripe</span><span>Git</span><span>Cursor</span><span>Claude Code</span></div></div>
-        <div class="card"><h3 class="skill-head">Spoken languages</h3><div class="chips"><span>English · C2</span><span>Greek · Native</span></div></div>
+        <div class="card"><h3 class="skill-head"><svg class="skill-icon" aria-hidden="true"><use href="#i-terminal"/></svg>Languages</h3><div class="chips"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Dart</span><span>Java</span><span>C</span><span>C#</span><span>PHP</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div>
+        <div class="card"><h3 class="skill-head"><svg class="skill-icon" aria-hidden="true"><use href="#i-layers"/></svg>Frameworks</h3><div class="chips"><span>React</span><span>Flutter</span><span>Node.js</span><span>Tailwind CSS</span><span>Vite</span><span>REST APIs</span></div></div>
+        <div class="card"><h3 class="skill-head"><svg class="skill-icon" aria-hidden="true"><use href="#i-sparkles"/></svg>AI / ML</h3><div class="chips"><span>PyTorch</span><span>Reinforcement Learning</span><span>LLM APIs</span><span>Gemini</span><span>OpenAI</span></div></div>
+        <div class="card"><h3 class="skill-head"><svg class="skill-icon" aria-hidden="true"><use href="#i-database"/></svg>Databases</h3><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Firestore</span><span>Oracle DB</span></div></div>
+        <div class="card"><h3 class="skill-head"><svg class="skill-icon" aria-hidden="true"><use href="#i-cloud"/></svg>Cloud &amp; tools</h3><div class="chips"><span>Google Cloud</span><span>Cloud Functions</span><span>Firebase</span><span>Stripe</span><span>Git</span><span>Cursor</span><span>Claude Code</span></div></div>
+        <div class="card"><h3 class="skill-head"><svg class="skill-icon" aria-hidden="true"><use href="#i-globe"/></svg>Spoken languages</h3><div class="chips"><span>English · C2</span><span>Greek · Native</span></div></div>
       </div>
     </section>
 
     <!-- Education -->
     <section id="education" class="section">
       <h2 class="eyebrow">04 · Education</h2>
-      <p class="section-title">Studies</p>
+      <p class="section-title"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>Studies</p>
       <div class="mt-10 grid gap-4 sm:grid-cols-2">
         <div class="card">
-          <p class="date">2025 — 2027 (expected)</p>
+          <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>
+          <p class="date mt-4 flex"><svg class="size-3.5" aria-hidden="true"><use href="#i-calendar"/></svg>2025 — 2027 (expected)</p>
           <h3 class="job-title mt-2">MSc, Artificial Intelligence &amp; Data Analytics</h3>
           <p class="job-org">University of Macedonia, Greece</p>
           <p class="mt-3 text-sm text-zinc-500">Thesis: decentralized spatial coordination among autonomous agents with undisclosed preferences.</p>
         </div>
         <div class="card">
-          <p class="date">2019 — 2024</p>
+          <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>
+          <p class="date mt-4 flex"><svg class="size-3.5" aria-hidden="true"><use href="#i-calendar"/></svg>2019 — 2024</p>
           <h3 class="job-title mt-2">BSc, Applied Informatics</h3>
           <p class="job-org">University of Macedonia, Greece</p>
           <p class="mt-3 text-sm text-zinc-500">Computer Science and Technology.</p>
@@ -225,8 +251,9 @@
     <!-- CTA -->
     <section class="section">
       <div class="relative overflow-hidden rounded-3xl border border-zinc-200 bg-gradient-to-br from-sky-50 via-indigo-50 to-fuchsia-50 p-8 sm:p-12">
-        <h2 class="text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl">Let's build something.</h2>
-        <p class="mt-3 max-w-xl text-zinc-600">Open to software engineering and AI roles, and to relocation. The fastest way to reach me is email.</p>
+        <span class="icon-tile mb-5 size-12"><svg class="size-6" aria-hidden="true"><use href="#i-send"/></svg></span>
+        <h2 class="text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl">Hiring? Let's talk.</h2>
+        <p class="mt-3 max-w-xl text-zinc-600">I'm open to software engineering and AI roles, full-time, and happy to relocate. Email me and I'll get back to you quickly.</p>
         <a href="mailto:hello@stanimeros.com" class="btn-primary mt-6">hello@stanimeros.com <span aria-hidden="true">→</span></a>
       </div>
     </section>

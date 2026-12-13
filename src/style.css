@@ -43,3 +43,15 @@
   .chips { @apply flex flex-wrap gap-1.5; }
   .chips span { @apply rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 text-sm text-zinc-700; }
 }
+
+@layer components {
+  .icon { @apply size-5; }
+  .icon-tile { @apply inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-sky-50 to-indigo-50 text-sky-600 ring-1 ring-sky-100; }
+  .section-title { @apply flex items-center gap-3; }
+  .stat { @apply relative; }
+  .stat-icon { @apply absolute top-5 right-5 size-5 text-sky-500/70; }
+  .date { @apply inline-flex items-center gap-1.5; }
+  .pub-venue { @apply inline-flex items-center gap-1.5; }
+  .skill-head { @apply flex items-center gap-2; }
+  .skill-icon { @apply size-4 text-sky-600; }
+}
