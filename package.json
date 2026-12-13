@@ -1,0 +1,15 @@
+{
+  "name": "cv-site",
+  "private": true,
+  "description": "cv.stanimeros.com: the CV as one static page (Tailwind CSS), deployed to Cloudflare Pages",
+  "scripts": {
+    "build": "./deploy.sh",
+    "dev": "./deploy.sh --serve",
+    "deploy": "./deploy.sh --yes"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4",
+    "tailwindcss": "^4",
+    "wrangler": "^4"
+  }
+}
