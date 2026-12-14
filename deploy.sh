@@ -24,7 +24,7 @@ zone_name=stanimeros.com
 [[ -d node_modules ]] || npm install --silent
 
 rm -rf dist && mkdir dist
-cp src/index.html dist/
+cp src/index.html src/og.png src/photo.jpg dist/
 npx tailwindcss -i src/style.css -o dist/style.css --minify 2>&1 | grep -v -e "^≈" -e "^Done" -e "^$" || true
 [[ -s dist/style.css ]] || { echo "Tailwind build failed" >&2; exit 1; }
 cat > dist/_headers <<'EOF'

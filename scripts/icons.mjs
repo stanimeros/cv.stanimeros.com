@@ -5,11 +5,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 const dir = "node_modules/@phosphor-icons/core/assets/duotone";
 // sprite id -> Phosphor icon name
 const icons = {
-  briefcase: "briefcase", flask: "flask", rocket: "rocket-launch", database: "database", code: "code",
-  book: "book-open", file: "file-text", cap: "graduation-cap", layers: "stack", terminal: "terminal-window",
-  sparkles: "sparkle", cloud: "cloud", globe: "globe", package: "package", phone: "device-mobile",
-  clock: "clock", pin: "map-pin", calendar: "calendar-blank", arrow: "arrow-up-right", send: "paper-plane-tilt",
-  mail: "envelope-simple", github: "github-logo", linkedin: "linkedin-logo",
+  arrow: "arrow-up-right", mail: "envelope-simple", github: "github-logo", linkedin: "linkedin-logo",
 };
 
 const symbols = Object.entries(icons).map(([id, name]) => {
