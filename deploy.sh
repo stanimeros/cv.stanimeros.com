@@ -25,8 +25,12 @@ zone_name=stanimeros.com
 
 rm -rf dist && mkdir dist
 cp src/index.html src/og.png src/photo.jpg dist/
-npx tailwindcss -i src/style.css -o dist/style.css --minify 2>&1 | grep -v -e "^≈" -e "^Done" -e "^$" || true
-[[ -s dist/style.css ]] || { echo "Tailwind build failed" >&2; exit 1; }
+npx tailwindcss -i src/style.css -o dist/style.css --minify
+[[ -s dist/style.css ]] || { echo "Tailwind build failed (no output)" >&2; exit 1; }
+grep -q -- '--color-paper' dist/style.css && grep -q -- '.bg-paper{' dist/style.css \
+  || { echo "dist/style.css looks like stale or uncompiled CSS; fix the Tailwind build" >&2; exit 1; }
+css_v=$(shasum -a 256 dist/style.css | awk '{print substr($1,1,12)}')
+sed -i '' "s/href=\"style.css\"/href=\"style.css?v=${css_v}\"/" dist/index.html
 cat > dist/_headers <<'EOF'
 /*
   X-Content-Type-Options: nosniff
